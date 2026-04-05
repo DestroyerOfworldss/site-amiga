@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DUDA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="chuva-container">
+        <img src="imagens/Dd amgs.jpeg" class="foto-caindo" style="left: 10%; animation-delay: 0s;">
+        <img src="imagens/dd e rafa.jpeg" class="foto-caindo" style="left: 30%; animation-delay: 1s;">
+        <img src="imagens/dd e amigo.jpeg" class="foto-caindo" style
+        ="left: 50%; animation-delay: 2s;">
+        <img src="imagens/dd na escola.jpeg" class="foto-caindo" style="left: 70%; animation-delay: 3s;">
+        <img src="imagens/dd e msc.jpeg" class="foto-caindo" style="left: 90%; animation-delay: 4s;">
+        <img src="imagens/1.jpeg" alt="" class="foto-caindo" style="left: 100%; animation-delay: 5s;">
+        <img src="imagens/10.jpeg" alt="" class="foto-caindo" style="left: 120%; animation-delay: 6s;">
+        <img src="imagens/11.jpeg" alt="" class="foto-caindo" style="left: 140%; animation-delay: 7s;">
+    </div>
+    <h1>DUDA</h1>
+    <hr>
+    <h2>Sobre a DUDA</h2>
+    <h3>Amigos e Amigas</h3>
+    <p>
+
+        <strong>Duda</strong> eh cheia de amigos e amigas. Seus amigos preferidos são oq ela mais conversa
+        (<strong>Nicholas</strong>,<strong>Maria Clara</strong>, <strong>Robert</strong>,<strong>Rafaela</strong>, <strong>Sophia</strong>, <strong>Duda A</strong>,<strong> Vitoria</strong>,<strong> Vitor</strong>, <strong>Kauã, Isabella</strong>...). <br>
+        Muitos ela conheceu na escola e aonde ela mora. <br>
+        <strong>Nicholas</strong>: Amigo favorito dela, ela sempre pode contar com ele. <br>
+        <strong>Maria C.</strong>(<strong>Malhego</strong>): Conheceu na escola, melhor amiga dela, sempre ajudando em tudo (dono do site sente saudades). <br>
+        <strong>Robert</strong>: Amigo que eh caidinho nela, sempre faz de tudo pra tentar conquistar ela. <br>
+        <strong>Rafa</strong>: Amiga da escola tambem, moreninha BI gente boa que sempre apoia ela em QUASE tudo. <br>
+        <strong>Sophia</strong>: Não se sabe se eh amiga fiel ou não mas para ela sim eh uma amizade verdadeira. <br>
+        <strong>Duda A</strong>: Gosta muito da amizade sempre conta tudo para ela e ela conta tudo pra outra. <br>
+        <strong>Vitoria</strong>: Desconhecida... <br>
+        <strong>Vitor</strong>: Gordin gente boa <br>
+        <strong>Kauã</strong>: Desconhecido... <br>
+        <strong>Isabella</strong>: Quando as duas tão juntas preparesse pois se estão quietas, pois estao aprontando. <br>
+
+
+    </p>
+    <h3>Escola</h3>
+    <p>
+        
+        Estuda no <strong>conhecimento</strong> desde o <strong>primeiro aninho</strong>, agora ela esta no <strong>7 ano</strong>, com suas amigas <br>
+        <strong>Malhego</strong> e <strong>Rafa</strong> elas <strong>"Estudam"</strong>, <strong>Brincam</strong>, <strong>Conversam</strong>, <strong>Incomodam</strong> os outros. Não se sabe muito sobre <br>
+        ela e seus conhecimentos escolares pois ela parece mais <strong>incomodar</strong> na aula do que <strong>estudar</strong>. <br>
+
+        
+    </p>
+    <h3>Pessoas Que Não Gosta</h3>
+    <p>
+
+        Ela não gosta de muita gente, <strong>não citaremos nomes</strong> mas ela não gosta de
+        pessoas que <strong>criam fofocas fakes</strong> sobre<strong> ela</strong> ou<strong> sobre outras</strong>, <strong>"bipolaridade"</strong> e outras coisas... <br>
+    </p>
+    <hr>
+    <h2>Redes Sociais</h2>
+    <h3>Instagram</h3>
+    <p><a href="https://www.instagram.com/pvd.da.dudesk/?utm_source=ig_web_button_share_sheet
+	" target="_blank" >/@pvd.da.dudesk</a></p>
+    <h3>TikTok</h3>
+    <p><a href="https://www.tiktok.com/@martins.duda12?_r=1&_t=ZS-95HB1NHAIoH" target="_blank" >/@martins.duda12</a></p>
+    <h3>WhatsApp</h3>
+    <p>Não posso divulgar o número né! ;)</p>
+    <hr>
+    <h2>Fotos da DUDA!</h2>
+
+    <ul>
+        <li> 
+            <img src="imagens/Dd amgs.jpeg" alt="Duda e Malhego" width="200">
+            <img src="imagens/dd e rafa.jpeg" alt="Duda e Rafa" width="200">
+            <img src="imagens/dd e amigo.jpeg" alt="Duda e amigos" width="200">
+            <img src="imagens/dd na escola.jpeg" alt="Duda e escola" width="200">
+            <img src="imagens/dd e msc.jpeg" alt="Duda e musica que gosta" width="200">
+        </li>
+    </ul>
+    <hr>
+        <script>
+    // Função que cria o coração no lugar do toque/clique
+    document.addEventListener('click', function(e) {
+        // Cria o elemento do coração
+        const coracao = document.createElement('div');
+        coracao.innerHTML = '❤️';
+        coracao.style.position = 'fixed';
+        coracao.style.left = e.clientX + 'px';
+        coracao.style.top = e.clientY + 'px';
+        coracao.style.fontSize = '30px';
+        coracao.style.pointerEvents = 'none'; // Para não atrapalhar o clique
+        coracao.style.animation = 'voarCora 1s ease-out forwards';
+        
+        document.body.appendChild(coracao);
+
+        // Deleta o coração depois de 1 segundo para não travar o site
+        setTimeout(() => {
+            coracao.remove();
+        }, 1000);
+    });
+</script>
+
+<style>
+    /* A animação que faz o coração subir e sumir */
+    @keyframes voarCora {
+        0% { transform: translateY(0) scale(1); opacity: 1; }
+        100% { transform: translateY(-150px) scale(2); opacity: 0; }
+    }
+</style>
+</body>
+</html>
